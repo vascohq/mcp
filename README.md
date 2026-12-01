@@ -12,19 +12,19 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/repo_license-MIT-blue.svg" alt="Repo License: MIT" /></a>
-  <a href="#installation"><img src="https://img.shields.io/badge/works_with-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex-172247" alt="Works with Antigravity, Claude Code, Codex" /></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/works_with-Claude%20%7C%20Codex%20%26%20ChatGPT%20%7C%20Antigravity-172247" alt="Works with Claude, Codex and ChatGPT, Antigravity" /></a>
   <a href="https://vasco.app"><img src="https://img.shields.io/badge/vasco.app-GTM%20Brain-172247" alt="Vasco" /></a>
 </p>
 
-The canonical home for **Vasco's MCP** and its agent plugin packaging. Connect Google Antigravity, Claude Code, and OpenAI Codex to your Vasco revenue context layer in one step.
+The canonical home for **Vasco's MCP** and its agent plugin packaging. Connect Claude and Claude Code, OpenAI Codex and ChatGPT, and Google Antigravity to your Vasco revenue context layer in one step.
 
 **Vasco is the GTM brain for AI agents.** It connects the systems that already hold your revenue context (CRM, billing, and calls) and gives them one schema, one set of identities, and one set of definitions.
 
 ## Quickstart
 
-- **Google Antigravity:** Install from the Antigravity Marketplace or run `agy plugin install https://github.com/vascohq/mcp`, then sign in with your Vasco account when prompted.
 - **Claude / Claude Code:** Install directly from the [Claude Directory](https://claude.ai/directory/vasco) (recommended, syncs across claude.ai, Claude desktop, and Claude Code), or install via CLI with `claude plugin marketplace add vascohq/mcp` and `claude plugin install vasco@vasco`.
-- **OpenAI Codex:** Install the plugin from `https://github.com/vascohq/mcp` in Codex and sign in with your Vasco account.
+- **OpenAI Codex / ChatGPT:** Install the plugin from `https://github.com/vascohq/mcp` in Codex and sign in with your Vasco account.
+- **Google Antigravity:** Install from the Antigravity Marketplace or run `agy plugin install https://github.com/vascohq/mcp`, then sign in with your Vasco account when prompted.
 
 Then try asking:
 
@@ -78,17 +78,6 @@ Set up a weekly Monday morning pacing digest in Slack
 
 ## Installation
 
-### Google Antigravity
-
-Install from **Customizations > Marketplace > Vasco** in Antigravity, or via the CLI from this repository:
-
-```bash
-agy plugin install https://github.com/vascohq/mcp
-agy plugin list
-```
-
-Sign in with your Vasco account when prompted the first time you use a Vasco tool. Enable, disable, or uninstall the plugin anytime from the Antigravity Customizations page.
-
 ### Claude / Claude Code
 
 The preferred way is to install Vasco directly from the [Claude Directory](https://claude.ai/directory/vasco). Once connected in claude.ai or the Claude desktop app, it syncs automatically to Claude Code sessions signed into the same account.
@@ -100,20 +89,31 @@ claude plugin marketplace add vascohq/mcp
 claude plugin install vasco@vasco
 ```
 
-### OpenAI Codex
+### OpenAI Codex / ChatGPT
 
 Install the plugin from this repository in Codex (via the Plugins menu or your marketplace configuration pointing to `https://github.com/vascohq/mcp`), then sign in with your Vasco account when prompted.
+
+### Google Antigravity
+
+Install from **Customizations > Marketplace > Vasco** in Antigravity, or via the CLI from this repository:
+
+```bash
+agy plugin install https://github.com/vascohq/mcp
+agy plugin list
+```
+
+Sign in with your Vasco account when prompted the first time you use a Vasco tool. Enable, disable, or uninstall the plugin anytime from the Antigravity Customizations page.
 
 ## What Lives Here
 
 | Path | Purpose |
 | :--- | :--- |
-| `plugin.json` | Google Antigravity plugin manifest. |
-| `mcp_config.json` | Google Antigravity MCP server configuration (`https://mcp.vasco.app/mcp`). |
 | `.claude-plugin/` | Claude Code plugin and marketplace manifests. |
 | `.codex-plugin/` | OpenAI Codex plugin manifest. |
 | `.agents/plugins/` | OpenAI Codex marketplace manifest. |
 | `mcp/http.json` | Shared MCP server definition (`https://mcp.vasco.app/mcp`) used by Claude Code and Codex. |
+| `plugin.json` | Google Antigravity plugin manifest. |
+| `mcp_config.json` | Google Antigravity MCP server configuration (`https://mcp.vasco.app/mcp`). |
 | `assets/logo.svg` | Shared Vasco icon across plugins. |
 
 ## Data and Privacy
