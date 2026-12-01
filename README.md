@@ -104,18 +104,6 @@ agy plugin list
 
 Sign in with your Vasco account when prompted the first time you use a Vasco tool. Enable, disable, or uninstall the plugin anytime from the Antigravity Customizations page.
 
-## What Lives Here
-
-| Path | Purpose |
-| :--- | :--- |
-| `.claude-plugin/` | Claude Code plugin and marketplace manifests. |
-| `.codex-plugin/` | OpenAI Codex plugin manifest. |
-| `.agents/plugins/` | OpenAI Codex marketplace manifest. |
-| `mcp/http.json` | Shared MCP server definition (`https://mcp.vasco.app/mcp`) used by Claude Code and Codex. |
-| `plugin.json` | Google Antigravity plugin manifest. |
-| `mcp_config.json` | Google Antigravity MCP server configuration (`https://mcp.vasco.app/mcp`). |
-| `assets/logo.svg` | Shared Vasco icon across plugins. |
-
 ## Data and Privacy
 
 - **Scoped to your organization:** Vasco's MCP acts only inside the Vasco organizations you belong to and enforces your Vasco role on every call.
