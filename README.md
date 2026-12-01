@@ -74,14 +74,23 @@ Set up a weekly Monday morning pacing digest in Slack
 
 ### Claude / Claude Code
 
-The preferred way is to install Vasco directly from the [Claude Directory](https://claude.ai/directory/vasco). Once connected in claude.ai or the Claude desktop app, it syncs automatically to Claude Code sessions signed into the same account.
+The preferred way is to install Vasco directly from the [Claude Directory](https://claude.ai/directory/vasco). Once connected in claude.ai or the Claude desktop app, it syncs automatically to Claude Code sessions signed into the same claude.ai account.
 
-To install directly from this repository in Claude Code CLI instead:
+To install directly from this repository in Claude Code instead, run inside a session:
+
+```text
+/plugin marketplace add vascohq/mcp
+/plugin install vasco@vasco
+```
+
+Or from your terminal:
 
 ```bash
 claude plugin marketplace add vascohq/mcp
 claude plugin install vasco@vasco
 ```
+
+If you connect from both places, Claude Code loads the plugin copy.
 
 ### OpenAI Codex / ChatGPT
 
