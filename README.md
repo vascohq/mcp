@@ -108,7 +108,6 @@ Sign in with your Vasco account when prompted the first time you use a Vasco too
 
 - [Vasco](https://vasco.app)
 - [Privacy Policy](https://vasco.app/legal/privacy)
-- [Antigravity Plugin Documentation](https://antigravity.google/docs/build-plugins/)
 
 ## License
 
