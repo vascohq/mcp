@@ -1,0 +1,23 @@
+{
+  "name": "vasco",
+  "version": "1.0.0",
+  "description": "The GTM brain for AI agents. Connects Claude Code to Vasco's MCP so you can ask how the quarter is pacing, what sits in the pipeline, or what is happening on an account, with your definitions and targets beside every number.",
+  "author": {
+    "name": "Vasco",
+    "url": "https://vasco.app"
+  },
+  "homepage": "https://vasco.app",
+  "repository": "https://github.com/vascohq/mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://vasco.app/legal/privacy",
+  "mcpServers": "./mcp/http.json",
+  "keywords": [
+    "vasco",
+    "gtm",
+    "revops",
+    "revenue",
+    "pipeline",
+    "crm",
+    "mcp"
+  ]
+}
