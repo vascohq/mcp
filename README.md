@@ -10,12 +10,6 @@
   <strong>The GTM brain for AI agents.</strong>
 </p>
 
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/repo_license-MIT-blue.svg" alt="Repo License: MIT" /></a>
-  <a href="#installation"><img src="https://img.shields.io/badge/works_with-Claude%20%7C%20Codex%20%26%20ChatGPT%20%7C%20Antigravity-172247" alt="Works with Claude, Codex and ChatGPT, Antigravity" /></a>
-  <a href="https://vasco.app"><img src="https://img.shields.io/badge/vasco.app-GTM%20Brain-172247" alt="Vasco" /></a>
-</p>
-
 The canonical home for **Vasco's MCP** and its agent plugin packaging. Connect Claude and Claude Code, OpenAI Codex and ChatGPT, and Google Antigravity to your Vasco revenue context layer in one step.
 
 **Vasco is the GTM brain for AI agents.** It connects the systems that already hold your revenue context (CRM, billing, and calls) and gives them one schema, one set of identities, and one set of definitions.
@@ -108,7 +102,3 @@ Sign in with your Vasco account when prompted the first time you use a Vasco too
 
 - [Vasco](https://vasco.app)
 - [Privacy Policy](https://vasco.app/legal/privacy)
-
-## License
-
-The plugin manifests, configuration files, and documentation in this repository are licensed under the [MIT License](LICENSE). Vasco's hosted MCP service (`https://mcp.vasco.app/mcp`), the Vasco platform, and the Vasco name and logo remain proprietary and are governed by your Vasco terms of service.
