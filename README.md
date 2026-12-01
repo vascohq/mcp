@@ -23,7 +23,7 @@ The canonical home for **Vasco's MCP** and its agent plugin packaging. Connect G
 ## Quickstart
 
 - **Google Antigravity:** Install from the Antigravity Marketplace or run `agy plugin install https://github.com/vascohq/mcp`, then sign in with your Vasco account when prompted.
-- **Claude Code:** Run `claude plugin marketplace add vascohq/mcp` followed by `claude plugin install vasco@vasco` (or install Vasco directly from the Claude marketplace).
+- **Claude / Claude Code:** Install directly from the [Claude Directory](https://claude.ai/directory/vasco) (recommended, syncs across claude.ai, Claude desktop, and Claude Code), or install via CLI with `claude plugin marketplace add vascohq/mcp` and `claude plugin install vasco@vasco`.
 - **OpenAI Codex:** Install the plugin from `https://github.com/vascohq/mcp` in Codex and sign in with your Vasco account.
 
 Then try asking:
@@ -89,16 +89,16 @@ agy plugin list
 
 Sign in with your Vasco account when prompted the first time you use a Vasco tool. Enable, disable, or uninstall the plugin anytime from the Antigravity Customizations page.
 
-### Claude Code
+### Claude / Claude Code
 
-Add the Vasco plugin marketplace and install the plugin:
+The preferred way is to install Vasco directly from the [Claude Directory](https://claude.ai/directory/vasco). Once connected in claude.ai or the Claude desktop app, it syncs automatically to Claude Code sessions signed into the same account.
+
+To install directly from this repository in Claude Code CLI instead:
 
 ```bash
 claude plugin marketplace add vascohq/mcp
 claude plugin install vasco@vasco
 ```
-
-Vasco is also listed in the Claude directory. Add it from **Customize > Plugins > Discover** in claude.ai or the Claude desktop app, and it syncs to Claude Code sessions signed into the same account.
 
 ### OpenAI Codex
 
