@@ -1,6 +1,6 @@
 # Vasco MCP and Plugins
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Repo License: MIT](https://img.shields.io/badge/repo_license-MIT-blue.svg)](LICENSE)
 [![Works with](https://img.shields.io/badge/works_with-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex-172247)](#installation)
 [![Vasco](https://img.shields.io/badge/vasco.app-GTM%20Brain-172247)](https://vasco.app)
 
@@ -112,4 +112,4 @@ Shared asset: `assets/logo.svg`.
 
 ## License
 
-[MIT](LICENSE)
+The plugin manifests, configuration files, and documentation in this repository are licensed under the [MIT License](LICENSE). Vasco's hosted MCP service (`https://mcp.vasco.app/mcp`), the Vasco platform, and the Vasco name and logo remain proprietary and are governed by your Vasco terms of service.
