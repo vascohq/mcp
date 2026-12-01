@@ -1,0 +1,43 @@
+{
+  "name": "vasco",
+  "version": "1.0.0",
+  "description": "The GTM brain for AI agents. Connects Codex to Vasco's MCP so you can ask how the quarter is pacing, what sits in the pipeline, or what is happening on an account, with your definitions and targets beside every number.",
+  "author": {
+    "name": "Vasco",
+    "url": "https://vasco.app"
+  },
+  "homepage": "https://vasco.app",
+  "repository": "https://github.com/vascohq/mcp",
+  "keywords": [
+    "vasco",
+    "gtm",
+    "revops",
+    "revenue",
+    "pipeline",
+    "crm",
+    "mcp"
+  ],
+  "mcpServers": "./mcp/http.json",
+  "interface": {
+    "displayName": "Vasco",
+    "shortDescription": "The GTM brain for AI agents",
+    "longDescription": "Vasco is the GTM brain for AI agents: the revenue context layer that lets go-to-market agents run in production. Ask how the quarter is pacing, what sits in the pipeline, or what is happening on an account. Every number comes from the definitions your team authored, with its target beside it. Each account is one account across your CRM, billing, and calls.",
+    "developerName": "Vasco",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://vasco.app",
+    "privacyPolicyURL": "https://vasco.app/legal/privacy",
+    "brandColor": "#172247",
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Where are we off plan this quarter, and which funnel stage is causing it?",
+      "Why are we losing ICP deals this quarter, backed by call evidence?",
+      "Which closing deals carry the same call risks as our recent losses?"
+    ]
+  }
+}

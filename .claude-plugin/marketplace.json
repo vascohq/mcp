@@ -1,0 +1,27 @@
+{
+  "name": "vasco",
+  "owner": {
+    "name": "Vasco",
+    "url": "https://vasco.app"
+  },
+  "metadata": {
+    "description": "Official Vasco plugin marketplace",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "vasco",
+      "source": "./",
+      "description": "The GTM brain for AI agents. Connects Claude Code to Vasco's MCP with your revenue definitions, plan targets, and unified accounts.",
+      "category": "productivity",
+      "tags": [
+        "vasco",
+        "gtm",
+        "revops",
+        "revenue",
+        "pipeline",
+        "mcp"
+      ]
+    }
+  ]
+}

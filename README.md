@@ -1,23 +1,113 @@
-# Vasco
+<p align="center">
+  <a href="https://vasco.app">
+    <img src="assets/logo.svg" alt="Vasco" width="84" height="84" />
+  </a>
+</p>
 
-**The GTM brain for AI agents.**
+<h1 align="center">Vasco MCP and Plugins</h1>
 
-Vasco is the GTM brain for AI agents: the revenue context layer that lets go-to-market agents run in production. It connects the systems that already hold your revenue context, and gives them one schema, one set of identities, and one set of definitions. This plugin opens that context to Antigravity through Vasco's MCP.
+<p align="center">
+  <strong>The GTM brain for AI agents.</strong>
+</p>
+
+The canonical home for **Vasco's MCP** and its agent plugin packaging. Connect Claude and Claude Code, OpenAI Codex and ChatGPT, and Google Antigravity to your Vasco revenue context layer in one step.
+
+**Vasco is the GTM brain for AI agents.** It connects the systems that already hold your revenue context (CRM, billing, and calls) and gives them one schema, one set of identities, and one set of definitions.
+
+## Quickstart
+
+- **Claude / Claude Code:** Install directly from the [Claude Directory](https://claude.ai/directory/vasco) (recommended, syncs across claude.ai, Claude desktop, and Claude Code), or install via CLI with `claude plugin marketplace add vascohq/mcp` and `claude plugin install vasco@vasco`.
+- **OpenAI Codex / ChatGPT:** Install the plugin from `https://github.com/vascohq/mcp` in Codex and sign in with your Vasco account.
+- **Google Antigravity:** Install from the Antigravity Marketplace or run `agy plugin install https://github.com/vascohq/mcp`, then sign in with your Vasco account when prompted.
+
+Then try asking:
+
+> "Where are we off plan this quarter, and which funnel stage is causing it?"
 
 ## Why Vasco
 
-Why not connect each tool to Antigravity on its own? Antigravity reasons well on what it can read, and each tool only knows itself. Antigravity cannot know what an SQL means at your company. It cannot know that a Stripe customer and a HubSpot company are the same account. It cannot know your target for the quarter, or that the last four deals with this pattern were lost. None of that lives in your raw data, so no model will infer it. With separate connectors, Antigravity guesses again on every question, and a confident guess is not a correct answer.
+Why not connect each tool to your agent on its own? Agents reason well on what they can read, and each tool only knows itself. An agent cannot know what an SQL means at your company. It cannot know that a Stripe customer and a HubSpot company are the same account. It cannot know your target for the quarter, or that the last four deals with this pattern were lost. None of that lives in your raw data, so no model will infer it. With separate connectors, the agent guesses again on every question, and a confident guess is not a correct answer.
 
-Vasco holds it. Identities are resolved, so one account is one account. Definitions are authored by you, so a metric means the same thing every time. The plan is loaded, so every number arrives with its target and its variance. Outcomes are tagged, so today's deal is compared against the ones that already closed.
+Vasco holds it:
 
-This plugin hands all four to Antigravity. Every metric carries a source and a definition you wrote, and Antigravity can trace a number back to the signal that moved it. Ask how the quarter is pacing against plan, what sits in the pipeline by motion, which ideal customer profiles convert, or what came up on an account's calls. Antigravity can also update your ICPs, your source mappings, and your go-to-market team model, and it asks you to confirm each change. You stay the author. Antigravity reasons on what you defined, not on what it inferred.
+- **Identities are resolved:** one account is one account across your CRM, billing, and calls.
+- **Definitions are authored by you:** a metric means the same thing every time.
+- **The plan is loaded:** every number arrives with its target and its variance.
+- **Outcomes are tagged:** today's deal is compared against the ones that already closed.
 
-## Getting started
+## What You Can Do
 
-Install from the Antigravity Marketplace or via the CLI:
+### Query your GTM brain
 
-```bash
-agy plugin install https://github.com/vascohq/antigravity-plugin
+| Tool | What it unlocks |
+| :--- | :--- |
+| `query_metric_engine` | Quantitative revenue, pipeline, and funnel metrics (ARR/MRR, deals, conversion rates, activity counts) broken down by motion, channel, rep, account, or custom dimension, with your plan targets beside every number. |
+| `query_context_graph` | AI-extracted qualitative signals from calls and emails (pain points, deal risks, champions, competitors, buying criteria, next steps) linked to resolved accounts and deal outcomes. |
+| `query_icp_metrics` & `query_icp_accounts` | Evaluate your Ideal Customer Profiles against real pipeline and win rates, with account-level receipts. |
+| `query_sql` & `launch_batch_inference` | Run ad-hoc SQL over your unified revenue data and answer tables of prompts in one batch. |
+
+### Build and maintain your GTM brain
+
+Vasco's MCP includes a full suite of tools to build, audit, and maintain your revenue context: ICPs, custom dimensions, funnel stages, motions, channels, source mappings, account resolution, team and quota models, and GTM data integrity checks. Your agent asks you to confirm each change, so you stay the author.
+
+### Deploy your GTM brain
+
+Turn your revenue context into autonomous workflows right from your agent:
+
+- **Agents and skills:** create, configure, and manage Vasco agents, skills, and tool grants.
+- **Scheduled tasks and digests:** set up automated daily and weekly digests (for example in Slack) so your team gets pacing updates, pipeline alerts, and risk summaries on a schedule.
+- **Pages and workflow runs:** publish shared pages and inspect recent workflow runs.
+
+## Usage
+
+Once installed, just ask your agent:
+
+```text
+Where are we off plan this quarter, and which funnel stage is causing it?
+Why are we losing ICP deals this quarter, backed by call evidence?
+Which closing deals carry the same call risks as our recent losses?
+Show pipeline by motion against target for this quarter
+Set up a weekly Monday morning pacing digest in Slack
 ```
 
-Sign in with your Vasco account when prompted the first time you use a Vasco tool. Enable, disable, or uninstall this plugin anytime from the Antigravity Customizations page.
+## Installation
+
+### Claude / Claude Code
+
+The preferred way is to install Vasco directly from the [Claude Directory](https://claude.ai/directory/vasco). Once connected in claude.ai or the Claude desktop app, it syncs automatically to Claude Code sessions signed into the same claude.ai account.
+
+To install directly from this repository in Claude Code instead, run inside a session:
+
+```text
+/plugin marketplace add vascohq/mcp
+/plugin install vasco@vasco
+```
+
+Or from your terminal:
+
+```bash
+claude plugin marketplace add vascohq/mcp
+claude plugin install vasco@vasco
+```
+
+If you connect from both places, Claude Code loads the plugin copy.
+
+### OpenAI Codex / ChatGPT
+
+Install the plugin from this repository in Codex (via the Plugins menu or your marketplace configuration pointing to `https://github.com/vascohq/mcp`), then sign in with your Vasco account when prompted.
+
+### Google Antigravity
+
+Install from **Customizations > Marketplace > Vasco** in Antigravity, or via the CLI from this repository:
+
+```bash
+agy plugin install https://github.com/vascohq/mcp
+agy plugin list
+```
+
+Sign in with your Vasco account when prompted the first time you use a Vasco tool. Enable, disable, or uninstall the plugin anytime from the Antigravity Customizations page.
+
+## Resources
+
+- [Vasco](https://vasco.app)
+- [Privacy Policy](https://vasco.app/legal/privacy)

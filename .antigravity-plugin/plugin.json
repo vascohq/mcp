@@ -1,7 +1,8 @@
 {
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "vasco",
   "displayName": "Vasco",
-  "description": "The GTM brain for AI agents. Connects Antigravity to Vasco's MCP so you can ask how the quarter is pacing, what sits in the pipeline, or what is happening on an account — with your definitions and targets beside every number.",
+  "description": "The GTM brain for AI agents. Connects Antigravity to Vasco's MCP so you can ask how the quarter is pacing, what sits in the pipeline, or what is happening on an account, with your definitions and targets beside every number.",
   "version": "1.0.0",
   "logo": "assets/logo.svg",
   "author": {
@@ -9,7 +10,7 @@
     "url": "https://vasco.app"
   },
   "homepage": "https://vasco.app",
-  "repository": "https://github.com/vascohq/antigravity-plugin",
+  "repository": "https://github.com/vascohq/mcp",
   "suggestedPrompts": [
     "Where are we off plan this quarter, and which funnel stage is causing it?",
     "Why are we losing ICP deals this quarter, backed by call evidence?",
