@@ -1,18 +1,64 @@
-# Vasco
+# Vasco MCP and Plugins
 
-**The GTM brain for AI agents.**
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Works with](https://img.shields.io/badge/works_with-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex-172247)](#installation)
+[![Vasco](https://img.shields.io/badge/vasco.app-GTM%20Brain-172247)](https://vasco.app)
 
-Vasco is the GTM brain for AI agents: the revenue context layer that lets go-to-market agents run in production. It connects the systems that already hold your revenue context, and gives them one schema, one set of identities, and one set of definitions. This repository packages Vasco's MCP as a plugin for Google Antigravity, Claude Code, and OpenAI Codex.
+The canonical home for **Vasco's MCP** and its agent plugin packaging. Connect Google Antigravity, Claude Code, and OpenAI Codex to your Vasco revenue context layer in one step.
+
+**Vasco is the GTM brain for AI agents.** It connects the systems that already hold your revenue context (CRM, billing, and calls) and gives them one schema, one set of identities, and one set of definitions.
+
+## Quickstart
+
+- **Google Antigravity:** Install from the Antigravity Marketplace or run `agy plugin install https://github.com/vascohq/mcp`, then sign in with your Vasco account when prompted.
+- **Claude Code:** Run `claude plugin marketplace add vascohq/mcp` followed by `claude plugin install vasco@vasco` (or install Vasco directly from the Claude marketplace).
+- **OpenAI Codex:** Install the plugin from `https://github.com/vascohq/mcp` in Codex and sign in with your Vasco account.
+
+Then try asking:
+
+> "Where are we off plan this quarter, and which funnel stage is causing it?"
 
 ## Why Vasco
 
 Why not connect each tool to your agent on its own? Agents reason well on what they can read, and each tool only knows itself. An agent cannot know what an SQL means at your company. It cannot know that a Stripe customer and a HubSpot company are the same account. It cannot know your target for the quarter, or that the last four deals with this pattern were lost. None of that lives in your raw data, so no model will infer it. With separate connectors, the agent guesses again on every question, and a confident guess is not a correct answer.
 
-Vasco holds it. Identities are resolved, so one account is one account. Definitions are authored by you, so a metric means the same thing every time. The plan is loaded, so every number arrives with its target and its variance. Outcomes are tagged, so today's deal is compared against the ones that already closed.
+Vasco holds it:
 
-Vasco's MCP hands all four to your agent. Every metric carries a source and a definition you wrote, and the agent can trace a number back to the signal that moved it. Ask how the quarter is pacing against plan, what sits in the pipeline by motion, which ideal customer profiles convert, or what came up on an account's calls. Your agent can also update your ICPs, your source mappings, and your go-to-market team model, and it asks you to confirm each change. You stay the author. The agent reasons on what you defined, not on what it inferred.
+- **Identities are resolved:** one account is one account across your CRM, billing, and calls.
+- **Definitions are authored by you:** a metric means the same thing every time.
+- **The plan is loaded:** every number arrives with its target and its variance.
+- **Outcomes are tagged:** today's deal is compared against the ones that already closed.
 
-## Install
+## What You Can Do
+
+### Query your GTM brain
+
+| Tool | What it unlocks |
+| :--- | :--- |
+| `query_metric_engine` | Quantitative revenue, pipeline, and funnel metrics (ARR/MRR, deals, conversion rates, activity counts) broken down by motion, channel, rep, account, or custom dimension, with your plan targets beside every number. |
+| `query_context_graph` | AI-extracted qualitative signals from calls and emails (pain points, deal risks, champions, competitors, buying criteria, next steps) linked to resolved accounts and deal outcomes. |
+| `query_icp_metrics` & `query_icp_accounts` | Evaluate your Ideal Customer Profiles against real pipeline and win rates, with account-level receipts. |
+| `query_sql` & `launch_batch_inference` | Run ad-hoc SQL over your unified revenue data and answer tables of prompts in one batch. |
+
+### Build and maintain your GTM brain
+
+Vasco's MCP includes a full suite of tools to build, audit, and maintain your revenue context: ICPs, custom dimensions, funnel stages, motions, channels, source mappings, account resolution, team and quota models, and GTM data integrity checks. Your agent asks you to confirm each change, so you stay the author.
+
+### Deploy your GTM brain
+
+Turn your revenue context into autonomous workflows right from your agent:
+
+- **Agents and skills:** create, configure, and manage Vasco agents, skills, and tool grants.
+- **Scheduled tasks and digests:** set up automated daily and weekly digests (for example in Slack) so your team gets pacing updates, pipeline alerts, and risk summaries on a schedule.
+- **Pages and workflow runs:** publish shared pages and inspect recent workflow runs.
+
+## Prompts to Try
+
+- `"Where are we off plan this quarter, and which funnel stage is causing it?"`
+- `"Why are we losing ICP deals this quarter, backed by call evidence?"`
+- `"Which closing deals carry the same call risks as our recent losses?"`
+
+## Installation
 
 ### Google Antigravity
 
@@ -37,18 +83,33 @@ When you first run a Vasco tool, Claude Code opens your browser to sign in with 
 
 ### OpenAI Codex
 
-Install the plugin from this repository in Codex (via the Plugins menu or your local marketplace configuration pointing to `https://github.com/vascohq/mcp`), then sign in with your Vasco account when prompted.
+Install the plugin from this repository in Codex (via the Plugins menu or your marketplace configuration pointing to `https://github.com/vascohq/mcp`), then sign in with your Vasco account when prompted.
 
-## Prompts to try
+## Plugin Packaging
 
-- "Where are we off plan this quarter, and which funnel stage is causing it?"
-- "Why are we losing ICP deals this quarter, backed by call evidence?"
-- "Which closing deals carry the same call risks as our recent losses?"
+This repository ships one shared icon and MCP endpoint (`https://mcp.vasco.app/mcp`) packaged for each supported agent:
 
-## What is in this repo
+| Agent | Manifest | MCP Config |
+| :--- | :--- | :--- |
+| **Google Antigravity** | `plugin.json` | `mcp_config.json` |
+| **Claude Code** | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | `mcp/http.json` |
+| **OpenAI Codex** | `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json` | `mcp/http.json` |
 
-- `plugin.json` and `mcp_config.json`: Google Antigravity plugin manifest and MCP server config (`https://mcp.vasco.app/mcp`)
-- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: Claude Code plugin and marketplace manifests
-- `.codex-plugin/plugin.json` and `.agents/plugins/marketplace.json`: OpenAI Codex plugin and marketplace manifests
-- `mcp/http.json`: Shared MCP server definition (`https://mcp.vasco.app/mcp`) used by Claude Code and Codex
-- `assets/logo.svg`: Vasco icon shared across plugins
+Shared asset: `assets/logo.svg`.
+
+## Data and Privacy
+
+- **Scoped to your organization:** Vasco's MCP acts only inside the Vasco organizations you belong to and enforces your Vasco role on every call.
+- **Explicit sign-in:** Your agent client handles browser sign-in with your Vasco account. No API keys or secrets are stored in this repository.
+- **Confirmation on writes:** Configuration updates (such as ICPs, source mappings, and team models) ask for your confirmation before applying changes.
+- **Policy:** See the [Vasco Privacy Policy](https://vasco.app/legal/privacy).
+
+## Resources
+
+- [Vasco](https://vasco.app)
+- [Privacy Policy](https://vasco.app/legal/privacy)
+- [Antigravity Plugin Documentation](https://antigravity.google/docs/build-plugins/)
+
+## License
+
+[MIT](LICENSE)
