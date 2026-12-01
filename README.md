@@ -1,8 +1,20 @@
-# Vasco MCP and Plugins
+<p align="center">
+  <a href="https://vasco.app">
+    <img src="assets/logo.svg" alt="Vasco" width="84" height="84" />
+  </a>
+</p>
 
-[![Repo License: MIT](https://img.shields.io/badge/repo_license-MIT-blue.svg)](LICENSE)
-[![Works with](https://img.shields.io/badge/works_with-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex-172247)](#installation)
-[![Vasco](https://img.shields.io/badge/vasco.app-GTM%20Brain-172247)](https://vasco.app)
+<h1 align="center">Vasco MCP and Plugins</h1>
+
+<p align="center">
+  <strong>The GTM brain for AI agents.</strong>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/repo_license-MIT-blue.svg" alt="Repo License: MIT" /></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/works_with-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex-172247" alt="Works with Antigravity, Claude Code, Codex" /></a>
+  <a href="https://vasco.app"><img src="https://img.shields.io/badge/vasco.app-GTM%20Brain-172247" alt="Vasco" /></a>
+</p>
 
 The canonical home for **Vasco's MCP** and its agent plugin packaging. Connect Google Antigravity, Claude Code, and OpenAI Codex to your Vasco revenue context layer in one step.
 
