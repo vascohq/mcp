@@ -104,13 +104,6 @@ agy plugin list
 
 Sign in with your Vasco account when prompted the first time you use a Vasco tool. Enable, disable, or uninstall the plugin anytime from the Antigravity Customizations page.
 
-## Data and Privacy
-
-- **Scoped to your organization:** Vasco's MCP acts only inside the Vasco organizations you belong to and enforces your Vasco role on every call.
-- **Explicit sign-in:** Your agent client handles browser sign-in with your Vasco account. No API keys or secrets are stored in this repository.
-- **Confirmation on writes:** Configuration updates (such as ICPs, source mappings, and team models) ask for your confirmation before applying changes.
-- **Policy:** See the [Vasco Privacy Policy](https://vasco.app/legal/privacy).
-
 ## Resources
 
 - [Vasco](https://vasco.app)
