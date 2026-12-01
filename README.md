@@ -51,4 +51,4 @@ Install the plugin from this repository in Codex (via the Plugins menu or your l
 - `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: Claude Code plugin and marketplace manifests
 - `.codex-plugin/plugin.json` and `.agents/plugins/marketplace.json`: OpenAI Codex plugin and marketplace manifests
 - `mcp/http.json`: Shared MCP server definition (`https://mcp.vasco.app/mcp`) used by Claude Code and Codex
-- `assets/`: Vasco icons (`logo.svg`, `logo.png`, `composer-icon.png`)
+- `assets/logo.svg`: Vasco icon shared across plugins

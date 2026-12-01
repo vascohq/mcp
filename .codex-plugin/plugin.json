@@ -33,8 +33,8 @@
     "websiteURL": "https://vasco.app",
     "privacyPolicyURL": "https://vasco.app/legal/privacy",
     "brandColor": "#172247",
-    "logo": "./assets/logo.png",
-    "composerIcon": "./assets/composer-icon.png",
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
     "defaultPrompt": [
       "Where are we off plan this quarter, and which funnel stage is causing it?",
       "Why are we losing ICP deals this quarter, backed by call evidence?",
