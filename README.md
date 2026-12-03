@@ -111,3 +111,13 @@ Sign in with your Vasco account when prompted the first time you use a Vasco too
 
 - [Vasco](https://vasco.app)
 - [Privacy Policy](https://vasco.app/legal/privacy)
+
+## Security
+
+To report a vulnerability, use [GitHub private vulnerability reporting](https://github.com/vascohq/mcp/security/advisories/new) instead of a public issue. See [SECURITY.md](SECURITY.md).
+
+## License and trademarks
+
+The files in this repository are under the [MIT License](LICENSE). The Vasco name and logo are trademarks of Vasco HQ Inc. and are not covered by that license. Claude, Codex, ChatGPT and Antigravity are trademarks of their owners.
+
+The official Vasco plugins come from this repository, the [Claude Directory](https://claude.ai/directory/vasco) and the Antigravity Marketplace.
