@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/vascohq/mcp/security/advisories/new
+    about: Report it privately. Please don't open a public issue.
+  - name: Get help with your Vasco account or data
+    url: https://help.vasco.app
+    about: Questions about Vasco itself go to the help center.
